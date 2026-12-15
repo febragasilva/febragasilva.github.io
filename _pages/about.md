@@ -2,8 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
+subtitle: subtitle: BSc in Applied Mathematics for Business student (University of São Paulo - <a href='https://dcm.ffclrp.usp.br/graduacao_man.php'>USP DCM</a>) · Machine Learning
 profile:
   align: right
   image: felipe.jpeg
