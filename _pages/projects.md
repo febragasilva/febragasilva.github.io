@@ -1,8 +1,8 @@
 ---
 layout: page
-title: projects
+title: projetos
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Implementações e experimentos de matemática e machine learning.
 nav: true
 nav_order: 3
 display_categories: [work, fun]
