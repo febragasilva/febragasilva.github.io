@@ -1,0 +1,53 @@
+/* Botões da página inicial */
+.home-buttons {
+  margin: 1rem 0 2rem;
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+
+.home-buttons .btn {
+  background: var(--global-theme-color);
+  color: #fff;
+  border-radius: 6px;
+  padding: .4rem 1rem;
+}
+
+.home-buttons .btn:hover {
+  opacity: .85;
+  color: #fff;
+}
+
+/* Artigos recentes (para uso futuro) */
+.home-article {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: flex-start;
+}
+
+.home-article img {
+  width: 120px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+/* Notas rápidas (para uso futuro) */
+.home-notes {
+  list-style: none;
+  padding: 0;
+}
+
+.home-notes li {
+  margin-bottom: 1rem;
+}
+
+.meta {
+  font-size: .85rem;
+  color: var(--global-text-color-light);
+}
+
+@media (max-width: 576px) {
+  .home-article { flex-direction: column; }
+  .home-article img { width: 100%; }
+}
