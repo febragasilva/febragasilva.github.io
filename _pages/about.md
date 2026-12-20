@@ -26,9 +26,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-{::nomarkdown}
 <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
-{:/nomarkdown}
+
+
 
 Olá, me chamo Felipe! Sou estudante de Matemática Aplicada a Negócios na USP, no terceiro semestre, e uso este blog para registrar o que aprendo e construo.
 
