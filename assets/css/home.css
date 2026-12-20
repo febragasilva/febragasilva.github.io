@@ -1,0 +1,28 @@
+/* Botões da página inicial */
+.home-buttons {
+  margin: 1rem 0 2rem;
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+
+.home-buttons .btn {
+  background: var(--global-theme-color);
+  color: #fff;
+  border-radius: 6px;
+  padding: .4rem 1rem;
+}
+
+.home-buttons .btn:hover {
+  opacity: .85;
+  color: #fff;
+}
+
+/* Artigos recentes (para uso futuro) */
+
+/* Notas rápidas (para uso futuro) */
+
+.meta {
+  font-size: .85rem;
+  color: var(--global-text-color-light);
+}
