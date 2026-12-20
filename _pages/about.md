@@ -21,8 +21,8 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+  enabled: true
+  scrollable: false # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
@@ -38,3 +38,9 @@ O que você encontra por aqui:
 - **Cursos:** indicações de cursos online e anotações das aulas
 
 Se você também estuda essas áreas, ou quer saber mais sobre elas, fique à vontade para explorar o site e trocar ideias comigo.
+
+<div class="home-buttons">
+  <a class="btn btn-sm z-depth-0" href="/blog/">Blog</a>
+  <a class="btn btn-sm z-depth-0" href="/projects/">Projetos</a>
+  <a class="btn btn-sm z-depth-0" href="/blog/tag/leituras/">Leituras</a>
+</div>
