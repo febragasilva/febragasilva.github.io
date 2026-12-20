@@ -32,9 +32,9 @@ Meu foco no momento é a combinação entre matemática, machine learning e proc
 
 O que você encontra por aqui:
 
-Projetos: implementações e experimentos com matemática, machine learning e visão computacional
-Notas de aula: resumos e anotações das disciplinas
-Leituras: comentários sobre os livros que estou lendo
-Cursos: indicações de cursos online e anotações das aulas
+- **Projetos**: implementações e experimentos com matemática, machine learning e visão computacional
+- **Notas de aula:** resumos e anotações das disciplinas
+- **Leituras:** comentários sobre os livros que estou lendo
+- **Cursos:** indicações de cursos online e anotações das aulas
 
 Se você também estuda essas áreas, ou quer saber mais sobre elas, fique à vontade para explorar o site e trocar ideias comigo.
