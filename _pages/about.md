@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: "Sobre mim"
 permalink: /
 subtitle: "Bacharelando em Matemática Aplicada a Negócios (Universidade de São Paulo - <a href='https://dcm.ffclrp.usp.br/graduacao_man.php'>USP DCM</a>) · Machine Learning"
 
@@ -26,11 +26,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Olá, eu sou Felipe. Sou estudante de Matemática Aplicada a Negócios na USP, e aqui registro meus estudos e projetos.
+Olá, me chamo Felipe! Sou estudante de Matemática Aplicada a Negócios na USP, no terceiro semestre, e uso este blog para registrar o que aprendo e construo.
 
-Meus interesses atuais são **machine learning**, **cálculo** e **álgebra linear**. Gosto de entender os fundamentos matemáticos por trás dos algoritmos e implementá-los do zero em código.
+Meu foco no momento é a combinação entre matemática, machine learning e processamento de imagens, com o objetivo de trabalhar com visão computacional. Programar é a parte de que mais gosto, porque é onde a teoria se transforma em algo prático. Ainda não sei exatamente onde isso vai me levar, mas sei que quero atuar como pesquisador na área de tecnologia.
 
-Neste site você encontra:
+O que você encontra por aqui:
 
-- **Blog:** notas de estudo e explicações
-- **Projetos:** implementações e experimentos
+Projetos: implementações e experimentos com matemática, machine learning e visão computacional
+Notas de aula: resumos e anotações das disciplinas
+Leituras: comentários sobre os livros que estou lendo
+Cursos: indicações de cursos online e anotações das aulas
+
+Se você também estuda essas áreas, ou quer saber mais sobre elas, fique à vontade para explorar o site e trocar ideias comigo.
